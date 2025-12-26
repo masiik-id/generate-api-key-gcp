@@ -86,27 +86,27 @@ python generate-apikey.py
   {
     "name": "projects/123456789/locations/global/keys/gemini-rot-1",
     "displayName": "gemini-rot 1",
-    "keyString": "AIzaSyAMX2AG4tbsazhcwhUMOMqkOE-GM4_ZMn4"
+    "keyString": "AIzaSyMX2AG4tbsazhcwhUMOMqkOE-GM4_ZMn4"
   },
   {
     "name": "projects/123456789/locations/global/keys/gemini-rot-2",
     "displayName": "gemini-rot 2",
-    "keyString": "AIzaSyALNzW1yX9nER5oTljdf85jzZ0IQzU8O_8"
+    "keyString": "AIzaSyALNzW1X9nER5oTljdf85jzZ0IQzU8O_8"
   },
   {
     "name": "projects/123456789/locations/global/keys/gemini-rot-3",
     "displayName": "gemini-rot 3",
-    "keyString": "AIzaSyA4BvnnxNSFQczt6eEVMNl-FlReroYuGcw"
+    "keyString": "AIzSyA4BvnnxNSFQczt6eEVMN-FlReroYuGcw"
   },
   {
     "name": "projects/123456789/locations/global/keys/gemini-rot-4",
     "displayName": "gemini-rot 4",
-    "keyString": "AIzaSyDlDop_qMDAY8IT6skLZQLRckZl22NLm9g"
+    "keyString": "AIzaSyDlDop_qMDAY8ITskLZQLRckZl2NLm9g"
   },
   {
     "name": "projects/123456789/locations/global/keys/gemini-rot-5",
     "displayName": "gemini-rot 5",
-    "keyString": "AIzaSyB35ptn_pkDXTBJ3LBCwPUj4sFJivcGZrQ"
+    "keyString": "AIzaSB35ptn_pkDXTBJ3LBCwPUj4sFJivcGZrQ"
   }
 ]
 ```
