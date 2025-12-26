@@ -5,14 +5,17 @@ import requests
 
 import os
 
-PROJECT_NUMBER = "927483127520"  # WAJIB project number
+PROJECT_NUMBER = "123456789"  # WAJIB project number
 COUNT = 5
 PREFIX = "gemini-rot"
 RESTRICT_TO_GEMINI = True
-GCLOUD = r"C:\Users\Arief\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\gcloud.cmd"  # sesuaikan dari output where
 
 print("RUNNING FILE:", os.path.abspath(__file__))
 print("GCLOUD PATH:", GCLOUD)
+
+#where gcloud
+#C:\Users\Arief\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\gcloud.cmd
+GCLOUD = r"C:\Users\Arief\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\gcloud.cmd"  # sesuaikan dari output where
 ADC_PATH = os.path.expanduser(r"~\AppData\Roaming\gcloud\application_default_credentials.json")
 os.environ["GOOGLE_APPLICATION_CREDENTIALS"] = ADC_PATH
 
